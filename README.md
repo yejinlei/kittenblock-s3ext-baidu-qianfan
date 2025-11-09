@@ -5,7 +5,7 @@
 
 ## 加载插件
 ![](images/load.png)
-插件地址：https://gitee.com/yejinlei/kittenblock-s3ext-http/repository/archive/master.zip
+插件地址：https://gitee.com/yejinlei/kittenblock-s3ext-baidu-qianfan/repository/archive/master.zip
 
 ## 百度千帆平台（略）
 
