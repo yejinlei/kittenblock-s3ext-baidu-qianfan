@@ -9,5 +9,5 @@
 
 ## 百度千帆平台（略）
 
-## Chat
+## Chat例子
 ![](images/chat.png)
