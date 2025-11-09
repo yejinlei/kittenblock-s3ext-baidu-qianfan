@@ -1,0 +1,16 @@
+{
+  "id": "baidu-qianfan",
+  "name": {
+    "en": "Baidu Qianfan Conversation",
+    "zh-cn": "百度千帆对话",
+    "zh-tw": "百度千帆對話"
+  },
+  "type": "AI",
+  "version": "0.1.0",
+  "describe": "百度千帆大模型对话扩展，支持创建对话和发送消息",
+  "creator": "Yee & Huihui",
+  "image": "logo.png",
+  "color1": "#EC5D77",
+  "color2": "#BF344D",
+  "color3": "#AF3249"
+}
