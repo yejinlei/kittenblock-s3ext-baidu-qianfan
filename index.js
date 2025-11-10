@@ -52,6 +52,17 @@ class QianfanExtension {
                             defaultValue: '你好'
                         }
                     }
+                },
+                {
+                    opcode: 'setProxyUrl',
+                    blockType: BlockType.COMMAND,
+                    text: '设置跨域代理 [CORSURL]',
+                    arguments: {
+                        CORSURL: {
+                            type: ArgumentType.STRING,
+                            defaultValue: 'http://localhost:8080/proxy?url='
+                        }
+                    }
                 }
             ],
             translation_map: {
@@ -90,7 +101,7 @@ class QianfanExtension {
         }
 
         return new Promise(resolve => {
-            fetch('https://qianfan.baidubce.com/v2/app/conversation', {
+            fetch(this.proxyUrl + 'https://qianfan.baidubce.com/v2/app/conversation', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -131,7 +142,7 @@ class QianfanExtension {
         }
 
         return new Promise(resolve => {
-            fetch('https://qianfan.baidubce.com/v2/app/conversation/runs', {
+            fetch(this.proxyUrl + 'https://qianfan.baidubce.com/v2/app/conversation/runs', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -175,6 +186,11 @@ class QianfanExtension {
                 resolve(`发送消息失败: ${error.message}`);
             });
         });
+    }
+
+    setProxyUrl(args) {
+        this.proxyUrl = args.CORSURL;
+        return '代理设置成功';
     }
 }
 
