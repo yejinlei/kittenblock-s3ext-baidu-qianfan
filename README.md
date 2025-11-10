@@ -15,4 +15,4 @@
 ## 问题
 - 解决Web版KittenBlock跨域问题
 ![](images/corsproxy.png)
-使用corssproxy可以配置：http://localhost:8080/proxy?url=，你也可以使用其他跨域代理服务。
+使用cors-proxy.exe，并配置设置跨域代理积木：http://localhost:8080/proxy?url=，你也可以使用其他跨域代理服务。
