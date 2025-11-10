@@ -60,7 +60,7 @@ class QianfanExtension {
                     arguments: {
                         CORSURL: {
                             type: ArgumentType.STRING,
-                            defaultValue: 'http://localhost:8080/proxy?url='
+                            defaultValue: ''
                         }
                     }
                 }
